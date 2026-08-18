@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T04:05:00Z",
+  "_captured_run_id": "r_3be3102f4f844f34afbb92ccda624172",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 24 rows from DATALINES.",
+    "NOTE: Wrote work.loan_profile (24 rows, 22 columns).",
+    "NOTE: FORMAT dot defined (1 ranges).",
+    "NOTE: FORMAT $blank defined (1 ranges).",
+    "NOTE: PROC UNIVARIATE"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

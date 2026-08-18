@@ -1,0 +1,548 @@
+                                       Freq. Distribution of Categorical Datatype
+
+                                                   The FREQ Procedure
+
+                                      Cumulative    Cumulative
+BranchID    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+2                   1      4.17            1         4.17
+3                   5     20.83            6        25.00
+4                   2      8.33            8        33.33
+5                   5     20.83           13        54.17
+6                   5     20.83           18        75.00
+7                   6     25.00           24       100.00
+
+                                       Cumulative    Cumulative
+ProductID    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+LN01                 4     16.67            4        16.67
+LN02                 2      8.33            6        25.00
+LN03                 4     16.67           10        41.67
+LN04                 4     16.67           14        58.33
+LN05                 6     25.00           20        83.33
+LN06                 3     12.50           23        95.83
+LN08                 1      4.17           24       100.00
+
+                                                      Cumulative    Cumulative
+Actual Application Grade    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------------------
+A                                   6     25.00            6        25.00
+B                                  10     41.67           16        66.67
+C                                   4     16.67           20        83.33
+D                                   4     16.67           24       100.00
+
+                                             Cumulative    Cumulative
+Actual Good Bad    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+0                         16     66.67           16        66.67
+1                          8     33.33           24       100.00
+
+                                         Cumulative    Cumulative
+Gender         Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+Blank value            7     29.17            7        29.17
+F                      7     29.17           14        58.33
+G                      4     16.67           18        75.00
+M                      6     25.00           24       100.00
+
+                                           Cumulative    Cumulative
+LiteracyLevel    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------
+C                        1      4.17            1         4.17
+D                        1      4.17            2         8.33
+E                        4     16.67            6        25.00
+H                        2      8.33            8        33.33
+N                        3     12.50           11        45.83
+P                        3     12.50           14        58.33
+PT                       1      4.17           15        62.50
+S                        1      4.17           16        66.67
+T                        6     25.00           22        91.67
+U                        2      8.33           24       100.00
+
+                                         Cumulative    Cumulative
+Occupation     Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+Blank value            1      4.17            1         4.17
+C                      4     16.67            5        20.83
+E                      3     12.50            8        33.33
+F                      4     16.67           12        50.00
+M                      5     20.83           17        70.83
+N                      1      4.17           18        75.00
+O                      2      8.33           20        83.33
+T                      2      8.33           22        91.67
+U                      2      8.33           24       100.00
+
+                                           Cumulative    Cumulative
+MaritalStatus    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------
+Blank value              5     20.83            5        20.83
+D                        6     25.00           11        45.83
+G                        1      4.17           12        50.00
+M                        1      4.17           13        54.17
+P                        4     16.67           17        70.83
+S                        4     16.67           21        87.50
+U                        1      4.17           22        91.67
+W                        2      8.33           24       100.00
+
+                                         Cumulative    Cumulative
+PurposeCode    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+1                      6     25.00            6        25.00
+2                      1      4.17            7        29.17
+4                      2      8.33            9        37.50
+5                      1      4.17           10        41.67
+6                      1      4.17           11        45.83
+7                      2      8.33           13        54.17
+8                      2      8.33           15        62.50
+9                      3     12.50           18        75.00
+10                     2      8.33           20        83.33
+11                     2      8.33           22        91.67
+12                     1      4.17           23        95.83
+13                     1      4.17           24       100.00
+
+                                     Cumulative    Cumulative
+DonorID    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+.                 11     45.83           11        45.83
+200                9     37.50           20        83.33
+204                4     16.67           24       100.00
+
+                                        Cumulative    Cumulative
+LoanSeries    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+1                    11     45.83           11        45.83
+2                    13     54.17           24       100.00
+
+                                             Cumulative    Cumulative
+CreditOfficerID    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+10                         1      4.17            1         4.17
+6                          2      8.33            3        12.50
+7                          2      8.33            5        20.83
+8                          2      8.33            7        29.17
+AMWAKHWAWA                 6     25.00           13        54.17
+GMAMBALA                  11     45.83           24       100.00
+
+                                      Cumulative    Cumulative
+SectorID    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+61                  9     37.50            9        37.50
+71                 10     41.67           19        79.17
+78                  5     20.83           24       100.00
+                                     Descriptive Statistics about Numeric Datatype
+
+                                                  The MEANS Procedure
+
+ Variable                   N               Mean           Std Dev           Minimum            Maximum
+ ------------------------------------------------------------------------------------------------------
+ Application Score         24         34.9583333        14.8806240        15.0000000         55.0000000
+ ArrearsDays               24        260.0416667       450.9217110         0.0000000       1300.0000000
+ Disbursement Amount       24     113125.0000000     72755.2851808     18000.0000000     220000.0000000
+ InstallmentAmt            24      15704.5700000      9999.7663068      2854.3400000      33899.3300000
+ ActualBalance             24      62728.4191667     48127.5711832      5454.5500000     188233.6400000
+ ArrearsPer                24          2.0833333         1.3805061         0.0000000          4.0000000
+ ArrearsAmount             24      18435.1691667     16575.0598333      1243.0500000      54964.5600000
+ ------------------------------------------------------------------------------------------------------
+
+                                    Univariate Detailed Analysis of Numeric Datatype
+
+                                                The UNIVARIATE Procedure
+                                              Variable:  Application Score
+
+                                                        Moments
+
+N                                 24    Sum Weights                       24
+Mean                       34.958333    Sum Observations          839.000000
+Std Deviation              14.880624    Variance                  221.432971
+Skewness                   -0.048457    Kurtosis                   -1.715972
+Uncorrected SS          34423.000000    Corrected SS             5092.958333
+Coeff Variation            42.566743    Std Error Mean              3.037495
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      34.958333  Std Deviation   14.880624
+Median    36.000000  Variance       221.432971
+Mode      15.000000  Range           40.000000
+
+     NOTE: The mode displayed is the smallest of 7 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      15.000000
+1%          15.000000
+5%          15.000000
+10%         17.000000
+25% Q1      19.500000
+50% Median  36.000000
+75% Q3      49.500000
+90%         53.000000
+95%         54.000000
+99%         55.000000
+100% Max    55.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+15.000000        14  51.000000         3
+15.000000        20  53.000000         6
+17.000000        16  53.000000        13
+17.000000        17  54.000000        21
+19.000000         8  55.000000         7
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  11.50894    Pr > |t|    <.0001
+                                    Sign           M        12    Pr >= |M|   <.0001
+                                    Signed Rank    S       150    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  ArrearsDays
+
+                                                        Moments
+
+N                                 24    Sum Weights                       24
+Mean                      260.041667    Sum Observations         6241.000000
+Std Deviation             450.921711    Variance               203330.389493
+Skewness                    1.769002    Kurtosis                    1.668315
+Uncorrected SS        6299519.000000    Corrected SS          4676598.958333
+Coeff Variation           173.403638    Std Error Mean             92.044009
+
+            Basic Statistical Measures            
+
+Location              Variability                 
+--------  ----------  -------------  -------------
+Mean      260.041667  Std Deviation     450.921711
+Median     30.000000  Variance       203330.389493
+Mode        0.000000  Range            1300.000000
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min         0.000000
+1%             0.000000
+5%             0.000000
+10%            0.000000
+25% Q1         5.000000
+50% Median    30.000000
+75% Q3       244.000000
+90%         1300.000000
+95%         1300.000000
+99%         1300.000000
+100% Max    1300.000000
+
+          Extreme Observations           
+
+      Lowest               Highest
+   Value       Obs        Value       Obs
+--------  --------  -----------  --------
+0.000000         6   500.000000         5
+0.000000        13   900.000000         4
+0.000000        15  1300.000000         8
+0.000000        16  1300.000000        22
+0.000000        18  1300.000000        23
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  2.825188    Pr > |t|    0.0096
+                                    Sign           M       9.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        95    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  Disbursement Amount
+
+                                                        Moments
+
+N                                 24    Sum Weights                       24
+Mean                   113125.000000    Sum Observations      2715000.000000
+Std Deviation           72755.285181    Variance              5293331521.739130
+Skewness                    0.146306    Kurtosis                   -1.590580
+Uncorrected SS        428881000000.000000    Corrected SS          121746625000.000000
+Coeff Variation            64.314064    Std Error Mean          14851.110399
+
+               Basic Statistical Measures                
+
+Location                 Variability                     
+--------  -------------  -------------  -----------------
+Mean      113125.000000  Std Deviation       72755.285181
+Median     87500.000000  Variance       5293331521.739130
+Mode      170000.000000  Range              202000.000000
+
+Quantiles (Definition 5) 
+
+Quantile         Estimate
+----------  -------------
+0% Min       18000.000000
+1%           18000.000000
+5%           25000.000000
+10%          25000.000000
+25% Q1       40000.000000
+50% Median   87500.000000
+75% Q3      170000.000000
+90%         215000.000000
+95%         220000.000000
+99%         220000.000000
+100% Max    220000.000000
+
+             Extreme Observations              
+
+        Lowest                  Highest
+       Value       Obs          Value       Obs
+------------  --------  -------------  --------
+18000.000000         1  170000.000000        23
+25000.000000         6  215000.000000         8
+25000.000000        24  215000.000000        10
+30000.000000         3  220000.000000         2
+30000.000000         5  220000.000000         4
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  7.617276    Pr > |t|    <.0001
+                                    Sign           M        12    Pr >= |M|   <.0001
+                                    Signed Rank    S       150    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  InstallmentAmt
+
+                                                        Moments
+
+N                                 24    Sum Weights                       24
+Mean                    15704.570000    Sum Observations       376909.680000
+Std Deviation            9999.766307    Variance              99995326.189835
+Skewness                    0.191392    Kurtosis                   -1.350191
+Uncorrected SS        8219096955.603801    Corrected SS          2299892502.366200
+Coeff Variation            63.674245    Std Error Mean           2041.193750
+
+              Basic Statistical Measures              
+
+Location                Variability                   
+--------  ------------  -------------  ---------------
+Mean      15704.570000  Std Deviation      9999.766307
+Median    16305.495000  Variance       99995326.189835
+Mode                 .  Range             31044.990000
+
+Quantiles (Definition 5)
+
+Quantile        Estimate
+----------  ------------
+0% Min       2854.340000
+1%           2854.340000
+5%           3027.250000
+10%          3954.760000
+25% Q1       5320.410000
+50% Median  16305.495000
+75% Q3      24747.795000
+90%         27413.010000
+95%         30645.360000
+99%         33899.330000
+100% Max    33899.330000
+
+            Extreme Observations             
+
+       Lowest                 Highest
+      Value       Obs         Value       Obs
+-----------  --------  ------------  --------
+2854.340000         1  27300.970000        22
+3027.250000         6  27315.950000         4
+3954.760000         3  27413.010000        10
+4497.410000        24  30645.360000        13
+4540.010000         5  33899.330000        15
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  7.693816    Pr > |t|    <.0001
+                                    Sign           M        12    Pr >= |M|   <.0001
+                                    Signed Rank    S       150    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  ActualBalance
+
+                                                        Moments
+
+N                                 24    Sum Weights                       24
+Mean                    62728.419167    Sum Observations      1505482.060000
+Std Deviation           48127.571183    Variance              2316263107.994278
+Skewness                    0.807746    Kurtosis                    0.382133
+Uncorrected SS        147710561191.445190    Corrected SS          53274051483.868401
+Coeff Variation            76.723711    Std Error Mean           9823.999330
+
+               Basic Statistical Measures               
+
+Location                Variability                     
+--------  ------------  -------------  -----------------
+Mean      62728.419167  Std Deviation       48127.571183
+Median    58730.765000  Variance       2316263107.994278
+Mode                 .  Range              182779.090000
+
+Quantiles (Definition 5) 
+
+Quantile         Estimate
+----------  -------------
+0% Min        5454.550000
+1%            5454.550000
+5%            6058.550000
+10%           7776.110000
+25% Q1       23731.005000
+50% Median   58730.765000
+75% Q3       91862.540000
+90%         126906.930000
+95%         139117.260000
+99%         188233.640000
+100% Max    188233.640000
+
+             Extreme Observations              
+
+        Lowest                  Highest
+       Value       Obs          Value       Obs
+------------  --------  -------------  --------
+ 5454.550000         5  102515.570000        23
+ 6058.550000         6  112966.130000         2
+ 7776.110000        24  126906.930000        22
+ 8656.690000         3  139117.260000        12
+13399.520000         1  188233.640000        10
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  6.385222    Pr > |t|    <.0001
+                                    Sign           M        12    Pr >= |M|   <.0001
+                                    Signed Rank    S       150    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  ArrearsPer
+
+                                                        Moments
+
+N                                 24    Sum Weights                       24
+Mean                        2.083333    Sum Observations           50.000000
+Std Deviation               1.380506    Variance                    1.905797
+Skewness                   -0.053583    Kurtosis                   -1.085031
+Uncorrected SS            148.000000    Corrected SS               43.833333
+Coeff Variation            66.264293    Std Error Mean              0.281795
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      2.083333  Std Deviation  1.380506
+Median    2.000000  Variance       1.905797
+Mode      2.000000  Range          4.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      1.000000
+50% Median  2.000000
+75% Q3      3.000000
+90%         4.000000
+95%         4.000000
+99%         4.000000
+100% Max    4.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.000000         2  4.000000         1
+0.000000         5  4.000000         9
+0.000000         6  4.000000        12
+0.000000        18  4.000000        14
+1.000000         4  4.000000        16
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  7.393091    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  ArrearsAmount
+
+                                                        Moments
+
+N                                 24    Sum Weights                       24
+Mean                    18435.169167    Sum Observations       442444.060000
+Std Deviation           16575.059833    Variance              274732608.478173
+Skewness                    0.730374    Kurtosis                   -0.616134
+Uncorrected SS        14475381087.884802    Corrected SS          6318849994.997984
+Coeff Variation            89.909996    Std Error Mean           3383.369921
+
+              Basic Statistical Measures               
+
+Location                Variability                    
+--------  ------------  -------------  ----------------
+Mean      18435.169167  Std Deviation      16575.059833
+Median    14436.420000  Variance       274732608.478173
+Mode                 .  Range              53721.510000
+
+Quantiles (Definition 5)
+
+Quantile        Estimate
+----------  ------------
+0% Min       1243.050000
+1%           1243.050000
+5%           1775.870000
+10%          2348.460000
+25% Q1       2963.545000
+50% Median  14436.420000
+75% Q3      31934.530000
+90%         42699.100000
+95%         48696.930000
+99%         54964.560000
+100% Max    54964.560000
+
+            Extreme Observations             
+
+       Lowest                 Highest
+      Value       Obs         Value       Obs
+-----------  --------  ------------  --------
+1243.050000        24  34248.400000         4
+1775.870000         9  36067.370000        14
+2348.460000         5  42699.100000        15
+2493.190000        20  48696.930000        23
+2810.680000         1  54964.560000         2
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   5.44876    Pr > |t|    <.0001
+                                    Sign           M        12    Pr >= |M|   <.0001
+                                    Signed Rank    S       150    Pr >= |S|   <.0001
+

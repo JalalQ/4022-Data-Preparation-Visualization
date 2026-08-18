@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_audit_freq_means",
+  "source_file": "19_Assignment_3_Audit.sas",
+  "source_blob_sha": "355fa3c32891f6cf3cbbbc597c14cdc141743cd7",
+  "source_commit": "586fa77c341419ec2363d263598011b3d1f1b87f",
+  "notes": "Data audit: PROC FORMAT (missing-value labels for numeric/character) + PROC FREQ with /missing across the categorical fields + PROC MEANS + PROC UNIVARIATE on the numeric fields. Original read the raw CSV via a hardcoded /global/home/... libname and PROC IMPORT; replaced with an inline DATALINES sample (24 rows) matching the columns of LOAN_PORTFOLIO_Original.csv (synthetic values, not the repo's real anonymized loan records) since the runner uploads script text only. PROC FREQ/MEANS/UNIVARIATE logic is unchanged from the original."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_eda_means_class",
+  "source_file": "19_Assignment_3_EDA.sas",
+  "source_blob_sha": "a0c23f1592f8160e1bf3cca8b6808dc8ee3431e2",
+  "source_commit": "586fa77c341419ec2363d263598011b3d1f1b87f",
+  "notes": "The 'which literacy level is most common / which branch has the most customers and largest average loan' questions: PROC FREQ on LiteracyLevel, then PROC MEANS with CLASS BranchID on Disbursement Amount. Original ran against project.loan_profile built by PROC IMPORT from a hardcoded libname; replaced with a small inline DATALINES sample (22 rows, synthetic values, same columns as LOAN_PORTFOLIO_Original.csv). FREQ/MEANS logic unchanged from the original."
+}

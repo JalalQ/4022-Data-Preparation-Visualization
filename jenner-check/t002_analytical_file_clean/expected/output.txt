@@ -1,0 +1,57 @@
+                                         Sample of loans_clean (first 10 rows)
+
+  Obs    Branch                ProductID  Application Score  ArrearsDays  Actual Application Grade        LiteracyLevel  Gender       Occupation  MaritalStatus  Internal_Indicator        Purpose  Disbursement Amount  InstallmentAmt  ActualBalance  ArrearsPer  ArrearsAmount  DisbursedOn      Days on File  Credit Grade  RatioPendingAmount  RatioInstallment  Arrears_Delay_Amount  RatioArrearsDay  ArrearsDayRank
+    1   Mchinji  Group Business Loan                     30            5  Good Quality              Tertiary             Male    Other            Divorced              Bad account   For Business              $18,000          $2,854        $13,400           4         $2,811    01DEC2012  19204.7762962963  C                          15.61             15.86                  1.02             0.03  Low Risk
+    2  Blantrye  Farming Loan                            42           30  Average Quality           Primary              Female  Civil Servants   Group                 Bad account    Real Estate             $220,000         $18,938       $112,966           0        $54,965    09JAN2011  19204.7843055556  A                          24.98              8.61                  4.22             0.16  Low Risk
+    3  Blantrye  Group Business Loan                     51            5  Best Quality              No Formal Education  Female  Civil Servants   Not Specified         Bad account    Real Estate              $30,000          $3,955         $8,657           2         $3,038    18MAY2012  19204.7785763889  A                          10.13             13.18                  0.40             0.03  Low Risk
+    4   Mchinji  Woman Loan                              49          900  Good Quality              Tertiary             Group   Business-person  Not Specified         Bad account  Bills Payment             $220,000         $27,316        $75,013           1        $34,248    03OCT2011  19204.7812152778  A                          15.57             12.42                 84.07             4.69  High Ris
+    5    Salima  Woman Loan                              40          500  Poor Quality              Primary              Group   Farmer           Not Specified         Bad account  Bills Payment              $30,000          $4,540         $5,455           0         $2,348    11APR2012  19204.7790046296  B                           7.83             15.13                 24.91             2.60  High Ris
+    6    Kawale  Woman Loan                              53            0  Poor Quality              Tertiary             Group   Business-person  Not Specified        Good account   For Business              $25,000          $3,027         $6,059           0         $2,889    06NOV2012  19204.7765856481  A                          11.56             12.11                  0.00             0.00  Low Risk
+    7   Mchinji  Loan to purchase Shares                 55           12  Good Quality              Primary              Group   Other            Not Specified         Bad account   For Business              $71,000         $14,415        $60,243           2         $7,213    17MAR2011  19204.7835300926  A                          10.16             20.30                  2.79             0.06  Low Risk
+    8    Salima  Emergency Loan                          19           30  Best Quality              Tertiary             Female  Civil Servants   Divorced              Bad account  Bills Payment              $50,000          $5,949        $26,844           4         $1,776    04APR2011  19204.7833217593  D                           3.55             11.90                  4.41             0.16  Low Risk
+    9    Salima  Emergency Loan                          32           98  Good Quality              Tertiary             Group   Civil Servants   Divorced              Bad account   For Business              $75,000         $11,099        $21,928           3         $9,894    05JUL2011  19204.7822569444  B                          13.19             14.80                  7.85             0.51  Medium R
+   10    Kawale  Emergency Loan                          44           12  Poor Quality              Not Specified        Female  Business-person  Not Specified        Good account   For Business             $150,000         $22,013       $139,117           4        $10,951    01JUL2012  19204.7780671296  A                           7.30             14.68                  3.05             0.06  Low Risk
+
+... 10 more observations (showing 10 of 20)
+
+                                              The Contents of loans_clean
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.loans_clean
+Observations:  20
+Variables:     24
+
+Variables (in alphabetical order):
+
+  #  Variable                  Type    Len  Format             Label
+---  ------------------------  ----  -----  -----------------  ---------------
+  1  Actual Application Grade  Char     10  $APPLICATIONGRADE  
+  2  ActualBalance              Num      8  DOLLAR8.           
+  3  Application Score          Num      3                     
+  4  ArrearsAmount              Num      8  DOLLAR8.           
+  5  ArrearsDayRank            Char      8  $11.               
+  6  ArrearsDays                Num      5                     
+  7  ArrearsPer                 Num      8                     
+  8  Arrears_Delay_Amount       Num      8  6.2                
+  9  Branch                     Num      8  BRANCH             BranchID
+ 10  Credit Grade              Char      1                     
+ 11  Days on File               Num      8                     
+ 12  DisbursedOn                Num      8  DATE9.             
+ 13  Disbursement Amount        Num      8  DOLLAR8.           
+ 14  Gender                    Char      1  $SEX               
+ 15  InstallmentAmt             Num      8  DOLLAR8.           
+ 16  Internal_Indicator         Num      8  INTERNAL           Actual Good Bad
+ 17  LiteracyLevel             Char     20  $EDUCATION         
+ 18  MaritalStatus             Char      2  $MARITAL           
+ 19  Occupation                Char      1  $PROFESSION        
+ 20  ProductID                 Char     25  $PRODUCTID         
+ 21  Purpose                    Num      8  PURPOSE            PurposeCode
+ 22  RatioArrearsDay            Num      8  6.2                
+ 23  RatioInstallment           Num      8  6.2                
+ 24  RatioPendingAmount         Num      8  6.2                
+
+-------------------------------------------------------------------------------
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_analytical_file_clean",
+  "source_file": "19_Assignment_3_Analytical_File.sas",
+  "source_blob_sha": "b338a09fdc08a866f2b38ec56d4fbf8ed19c1605",
+  "source_commit": "586fa77c341419ec2363d263598011b3d1f1b87f",
+  "notes": "Data cleaning/derivation: 9-value-list PROC FORMAT block, a DATA step that renames/drops/reformats fields, filters outliers, and computes the five derived risk ratios (RatioPendingAmount, RatioInstallment, Arrears_Delay_Amount, RatioArrearsDay, ArrearsDayRank/CreditGrade). Original read work.loan_profile from a hardcoded /global/home/... libname and PROC EXPORTed to a hardcoded path; replaced with an inline DATALINES sample (24 rows, same columns as LOAN_PORTFOLIO_Original.csv, synthetic values) and PROC PRINT/PROC CONTENTS in place of PROC EXPORT so the bundle's result is observable in the API response. DisbursedOn is read as text then converted with input(...,date9.) rather than an inline 'DisbursedOn date9.' informat in the INPUT variable list -- the inline-informat form triggered a live field-alignment bug in Jenner (the next listed variable came back missing/shifted by one field); filed separately as a regression test, not part of this PR. All PROC FORMAT value lists, DATA step logic, and the five derived-variable formulas are unchanged from the original script, including its own pre-existing 'Days on File' datetime/date scale mismatch (input(...,DTDate.) against a plain date literal), which is the student's own code and was left as written."
+}

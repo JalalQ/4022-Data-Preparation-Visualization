@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_eda_sort_print",
+  "source_file": "19_Assignment_3_EDA.sas",
+  "source_blob_sha": "a0c23f1592f8160e1bf3cca8b6808dc8ee3431e2",
+  "source_commit": "586fa77c341419ec2363d263598011b3d1f1b87f",
+  "notes": "The PROC SORT (descending ArrearsAmount) + PROC PRINT(obs=50) block surfacing loans with high arrears amount/days that are still flagged 'Good account' (Internal_Indicator=1). Original ran against project.loans_clean built from a hardcoded libname; replaced with a small inline DATALINES sample (22 rows, synthetic values, same columns). SORT/PRINT logic and the obs=50 cap are unchanged from the original."
+}

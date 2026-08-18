@@ -1,0 +1,18 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.loans_clean
+
+NOTE: Processing inline DATALINES (22 lines)
+
+NOTE: Read 22 rows from DATALINES.
+NOTE: Wrote work.loans_clean (22 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=work.loans_clean
+
+NOTE: Read 22 rows from work.loans_clean.
+NOTE: Wrote work.sorted (22 rows, 12 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=work.sorted
+
+NOTE: PROC PRINT completed: 22 observations printed, 4 variables

@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T04:35:00Z",
+  "_captured_run_id": "r_8f720abf57d84fbc8099228768c6ccd4",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 22 rows from DATALINES.",
+    "NOTE: Wrote work.loans_clean (22 rows, 11 columns).",
+    "NOTE: PROC TABULATE"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

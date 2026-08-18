@@ -1,0 +1,61 @@
+                                                The UNIVARIATE Procedure
+                                                 Variable:  ArrearsDays
+
+                                                        Moments
+
+N                                 22    Sum Weights                       22
+Mean                      379.818182    Sum Observations         8356.000000
+Std Deviation             499.869091    Variance               249869.108225
+Skewness                    1.623719    Kurtosis                    2.353056
+Uncorrected SS        8421012.000000    Corrected SS          5247251.272727
+Coeff Variation           131.607468    Std Error Mean            106.572448
+
+            Basic Statistical Measures            
+
+Location              Variability                 
+--------  ----------  -------------  -------------
+Mean      379.818182  Std Deviation     499.869091
+Median    124.000000  Variance       249869.108225
+Mode      338.000000  Range            1847.000000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 3.
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min         0.000000
+1%             0.000000
+5%             0.000000
+10%            5.000000
+25% Q1        12.000000
+50% Median   124.000000
+75% Q3       500.000000
+90%          900.000000
+95%         1300.000000
+99%         1847.000000
+100% Max    1847.000000
+
+           Extreme Observations           
+
+      Lowest                Highest
+    Value       Obs        Value       Obs
+---------  --------  -----------  --------
+ 0.000000        10   900.000000         3
+ 0.000000        18   900.000000        11
+ 5.000000         4   900.000000        17
+ 5.000000        12  1300.000000        14
+12.000000        15  1847.000000         9
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.563943    Pr > |t|    0.0018
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+AccountID
+---------
+  3000009

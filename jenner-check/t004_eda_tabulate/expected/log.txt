@@ -1,0 +1,11 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.loans_clean
+
+NOTE: Processing inline DATALINES (22 lines)
+
+NOTE: Read 22 rows from DATALINES.
+NOTE: Wrote work.loans_clean (22 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TABULATE
